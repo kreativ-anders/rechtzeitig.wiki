@@ -2,7 +2,7 @@
 
 All 100 checks, one page per group. Each names its legal basis and primary sources; findings are risk hints, not legal advice.
 
-**Scope** says what a check reads: *Website* runs with a `url`, *Repository* when `actions/checkout` runs before rechtzeitig, *Repository + website* needs both. `modules` picks groups or scopes, see [Inputs](Workflow#inputs). To turn one rule off: [Turning a rule off](Workflow#turning-a-rule-off).
+**Scope** says what a check reads: *Website* runs with a `url`, *Repository* when `actions/checkout` runs before rechtzeitig, *Repository + website* needs both. `modules` picks groups or scopes, see [Inputs](Inputs). To turn one rule off: [Suppressions](Suppressions).
 
 | Group | Checks | What |
 |---|---|---|
