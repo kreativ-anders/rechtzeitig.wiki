@@ -1,4 +1,4 @@
-<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0. Edit rule.yml, not this page. -->
+<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0 by npm run docs. Edit those, not this page. -->
 
 Headers, TLS, exposed files, committed secrets, vulnerable or invented packages, risky workflows and AI agent settings. 42 checks, most severe first. All groups: [Checks](Checks).
 
@@ -223,7 +223,7 @@ Headers, TLS, exposed files, committed secrets, vulnerable or invented packages,
 
 **Scripts and stylesheets from other sites carry an integrity hash** · medium · Website · Art. 32 GDPR
 
-- **How:** Lists <script src> and <link rel=stylesheet> elements in the HTML of the site's own pages (load without JavaScript, also where the load with JavaScript failed) that point to another site and have no integrity attribute; for services whose files change under the same URL (`data/subresource-integrity.yml`) it adds how to fix them without a hash.
+- **How:** Lists `<script src>` and `<link rel=stylesheet>` elements in the HTML of the site's own pages (load without JavaScript, also where the load with JavaScript failed) that point to another site and have no integrity attribute; for services whose files change under the same URL (`data/subresource-integrity.yml`) it adds how to fix them without a hash.
 - **Fix:** Load fixed versions of other sites' files with integrity="sha384-…" and crossorigin="anonymous" (most CDNs show the hash), or host the file yourself. For services that change their file under the same URL, host a pinned copy or accept the risk knowingly.
 - **Sources:** [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2016/679/oj), [w3.org](https://www.w3.org/TR/sri/#resource-integrity), [w3.org](https://www.w3.org/TR/sri/#the-integrity-attribute) · reviewed 2026-11-11 · [code](https://github.com/kreativ-anders/rechtzeitig/tree/v0.8.0/checks/security/subresource-integrity)
 
@@ -239,7 +239,7 @@ Headers, TLS, exposed files, committed secrets, vulnerable or invented packages,
 
 **Security headers from the repository reach the site** · medium · Repository + website · Art. 32 GDPR
 
-- **How:** Reads the headers that `vercel.json`, `firebase.json`, `netlify.toml`, `_headers` and `.htaccess` set for every path, keeps the security headers in `data/header-configs.yml`, and compares them with the start page's response headers (CSP and Referrer-Policy also from <meta>): a header not sent warns, a different value gives info; nginx, `next.config` and helmet are not read.
+- **How:** Reads the headers that `vercel.json`, `firebase.json`, `netlify.toml`, `_headers` and `.htaccess` set for every path, keeps the security headers in `data/header-configs.yml`, and compares them with the start page's response headers (CSP and Referrer-Policy also from `<meta>`): a header not sent warns, a different value gives info; nginx, `next.config` and helmet are not read.
 - **Fix:** Check that the config is deployed (right folder, right host) and that no proxy or CDN overrides the headers. Then deploy again.
 - **Sources:** [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2016/679/oj), [w3.org](https://www.w3.org/TR/CSP3/) · reviewed 2026-11-08 · [code](https://github.com/kreativ-anders/rechtzeitig/tree/v0.8.0/checks/security/headers-deployed)
 
@@ -304,7 +304,7 @@ Headers, TLS, exposed files, committed secrets, vulnerable or invented packages,
 **GitHub Actions are pinned to a commit** · low · Repository · CRA Art. 13(5), due diligence for third-party components (from 11 Dec 2027)
 
 - **How:** Reads `uses:` lines in `.github/workflows/*.yml` and lists actions not pinned to a 40-character commit SHA; gives info instead of no finding when one of its files is over the `repo` limit in `data/thresholds.yml` or only a Git LFS pointer.
-- **Fix:** Use owner/action@<commit-sha> instead of a tag; Dependabot keeps the SHAs current.
+- **Fix:** Use owner/action@`<commit-sha>` instead of a tag; Dependabot keeps the SHAs current.
 - **Sources:** [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2024/2847/oj) · reviewed 2026-11-04 · [code](https://github.com/kreativ-anders/rechtzeitig/tree/v0.8.0/checks/security/actions-pinning)
 
 ## SEC-DNS-002
@@ -319,15 +319,15 @@ Headers, TLS, exposed files, committed secrets, vulnerable or invented packages,
 
 **Security headers are set** · low · Website · Art. 32 GDPR
 
-- **How:** Reads the response headers of the start page (HSTS, CSP, X-Content-Type-Options, Referrer-Policy, frame protection), accepts CSP and Referrer-Policy from <meta> tags, which browsers apply too, and HSTS as given for top-level domains in `data/hsts-preload.yml`.
-- **Fix:** Set the missing headers in the web server or hosting. CSP and Referrer-Policy also work as <meta> tags; frame-ancestors and nosniff only work as headers.
+- **How:** Reads the response headers of the start page (HSTS, CSP, X-Content-Type-Options, Referrer-Policy, frame protection), accepts CSP and Referrer-Policy from `<meta>` tags, which browsers apply too, and HSTS as given for top-level domains in `data/hsts-preload.yml`.
+- **Fix:** Set the missing headers in the web server or hosting. CSP and Referrer-Policy also work as `<meta>` tags; frame-ancestors and nosniff only work as headers.
 - **Sources:** [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2016/679/oj), [w3.org](https://www.w3.org/TR/CSP3/#meta-element), [hstspreload.org](https://hstspreload.org/) · reviewed 2026-11-04 · [code](https://github.com/kreativ-anders/rechtzeitig/tree/v0.8.0/checks/security/headers)
 
 ## SEC-HDR-004
 
 **Permissions-Policy and Cross-Origin-Opener-Policy are set** · low · Website · Art. 32 GDPR
 
-- **How:** Reads the response headers of the start page for Permissions-Policy and a Cross-Origin-Opener-Policy other than unsafe-none, and names both when they appear only in <meta>, where browsers ignore them, or COOP only as report-only.
+- **How:** Reads the response headers of the start page for Permissions-Policy and a Cross-Origin-Opener-Policy other than unsafe-none, and names both when they appear only in `<meta>`, where browsers ignore them, or COOP only as report-only.
 - **Fix:** Set Permissions-Policy in the web server and turn off features the site does not use (for example camera=(), microphone=(), geolocation=()), plus Cross-Origin-Opener-Policy: same-origin, or same-origin-allow-popups when the site opens login or payment windows.
 - **Sources:** [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2016/679/oj), [w3.org](https://www.w3.org/TR/permissions-policy/#permissions-policy-http-header-field), [html.spec.whatwg.org](https://html.spec.whatwg.org/multipage/browsers.html#the-coop-headers) · reviewed 2026-11-04 · [code](https://github.com/kreativ-anders/rechtzeitig/tree/v0.8.0/checks/security/isolation-headers)
 

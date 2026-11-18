@@ -1,4 +1,4 @@
-<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0. Edit rule.yml, not this page. -->
+<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0 by npm run docs. Edit those, not this page. -->
 
 Caching, compression, image formats, lazy loading, pages that work without JavaScript, green hosting. 7 checks, most severe first. All groups: [Checks](Checks).
 
@@ -23,7 +23,7 @@ Caching, compression, image formats, lazy loading, pages that work without JavaS
 **Images and fonts use efficient formats** · low · Website · Technical, no single law
 
 - **How:** Lists the site's own images in JPEG, PNG or GIF and fonts in TTF or OTF, by Content-Type or else file extension (`data/file-formats.yml`), ignoring favicons and touch icons.
-- **Fix:** Serve images as WebP or AVIF (with <picture> and a fallback where needed) and fonts as WOFF2.
+- **Fix:** Serve images as WebP or AVIF (with `<picture>` and a fallback where needed) and fonts as WOFF2.
 - **Sources:** [w3.org](https://www.w3.org/TR/web-sustainability-guidelines/#optimized-media), [w3.org](https://www.w3.org/TR/web-sustainability-guidelines/#web-font-optimization) · reviewed 2026-11-04 · [code](https://github.com/kreativ-anders/rechtzeitig/tree/v0.8.0/checks/sustainability/modern-formats)
 
 ## SUS-HOST-001

@@ -1,4 +1,4 @@
-<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v0.8.0. Edit those, not this page. -->
+<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v0.8.0 by npm run docs. Edit those, not this page. -->
 
 Every input is optional; left out or empty it uses its default. The output `result` is `pass`, `warn` or `fail`. First setup: [Getting started](Getting-started).
 

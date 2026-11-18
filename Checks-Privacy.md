@@ -1,4 +1,4 @@
-<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0. Edit rule.yml, not this page. -->
+<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0 by npm run docs. Edit those, not this page. -->
 
 Cookies, trackers and third parties before consent, the consent banner, and whether the privacy policy names what the site and the code use. 16 checks, most severe first. All groups: [Checks](Checks).
 

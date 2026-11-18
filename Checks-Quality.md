@@ -1,4 +1,4 @@
-<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0. Edit rule.yml, not this page. -->
+<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0 by npm run docs. Edit those, not this page. -->
 
 Shortcuts that hide problems: hollow tests, neutralized CI, placeholder code, broken suppressions. No legal basis. 4 checks, most severe first. All groups: [Checks](Checks).
 
