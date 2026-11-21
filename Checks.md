@@ -1,4 +1,4 @@
-<!-- Generated from checks/**/rule.yml of rechtzeitig v0.8.0 by npm run docs. Edit those, not this page. -->
+<!-- Generated from checks/**/rule.yml of rechtzeitig v0.9.0 by npm run docs. Edit those, not this page. -->
 
 All 100 checks, one page per group. Each names its legal basis and primary sources; findings are risk hints, not legal advice.
 

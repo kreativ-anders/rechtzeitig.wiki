@@ -1,15 +1,14 @@
-<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v0.8.0 by npm run docs. Edit those, not this page. -->
+<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v0.9.0 by npm run docs. Edit those, not this page. -->
 
-Every input is optional; left out or empty it uses its default. The output `result` is `pass`, `warn` or `fail`. First setup: [Getting started](Getting-started).
+Every input is optional; left out or empty it uses its default. Outputs: `result` is `pass`, `warn` or `fail`; `report` is the path of the report JSON on the runner ([Report](Report)). First setup: [Getting started](Getting-started).
 
 | Input | Default | Meaning |
 |---|---|---|
 | `url` | empty | URL of the start page. Leave empty to scan only the repository. |
-| `language` | `de` | Language of the site (de, en, a list such as de,en, or all). |
+| `language` | `auto` | Language of the site, for the words checks look for. auto = from the start page's html lang and hreflang alternates, de when none of them is in lang/ (the summary names the result). Or de, en, a list such as de,en, or all. |
 | `subscriptions` | `false` | true if visitors can sign up for subscriptions (checks the cancellation button, § 312k BGB). |
 | `sales` | `false` | true if consumers buy or sign contracts on the site (turns on the shop checks for withdrawal, order button, prices and T&Cs). |
 | `modules` | empty | Comma list of check groups (legal, privacy, security, sustainability, accessibility, quality) or scopes (website, repository, both; repo is the same as repository) to run. A check runs when its group or its scope is listed; a check of both runs for website or repository, and both picks only those. Empty = all. |
-| `report-language` | empty | Language of the report (de or en). Empty = same as language. |
 | `fail-on` | `never` | When the job fails. never = report only, fail = on any fail, warn = on any warn or fail. |
 | `max-pages` | `10` | How many pages to visit at most. |
 | `repository` | workspace | Folder to scan for lockfiles, licenses and secrets. Empty folder (no checkout) = skip. |
@@ -17,8 +16,9 @@ Every input is optional; left out or empty it uses its default. The output `resu
 | `vulnerabilities` | `false` | Opt-in. true sends the name and version of every locked component to api.osv.dev to look up known vulnerabilities. false = send nothing, skip the rule. |
 | `green-hosting` | `false` | Opt-in. true asks api.thegreenwebfoundation.org whether the site's host runs on green energy and sends the host name only. false = send nothing, skip the rule. |
 | `require-sandbox` | `true` | true = stop when Chrome cannot start with its sandbox. false = then scan without it, only for sites you trust. |
-| `report-visibility` | `auto` | How much of the report the run shows. auto = everything for private and internal repositories; for public ones only how many checks ended in each status, no artifact (the details go to the Security tab with sarif-upload). full = findings with places in summary, log, annotations and artifact, also on public repositories, where anyone can read them. |
 | `sarif-upload` | `auto` | Upload the findings as SARIF to GitHub code scanning, so they show as alerts in the Security tab, which only people with write access see. auto = upload where GitHub allows it (job permission security-events write; private repositories also need actions read and GitHub Code Security), otherwise skip with a notice. true = the same, but a skip or failure is a warning. false = never. The upload never fails the job. |
+
+Removed, ignored with a warning when set: `report-language`, `report-visibility`.
 
 ## What runs when
 
