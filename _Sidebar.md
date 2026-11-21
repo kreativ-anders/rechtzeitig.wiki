@@ -7,6 +7,7 @@
   - [Sustainability](Checks-Sustainability)
   - [Accessibility](Checks-Accessibility)
   - [Code quality](Checks-Quality)
+  - [Fairness (DFA preview)](Fairness)
 - [Inputs](Inputs)
 - [Report](Report)
   - [Report format](Report-format)
