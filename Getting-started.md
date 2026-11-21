@@ -34,3 +34,5 @@ updates:
     schedule:
       interval: weekly
 ```
+
+On github.com you can also lock the workflow with `gh actions-lock` (`gh extension install github/gh-actions-lock`). It writes `.github/workflows/actions.lock`, which records every action by commit and repository id, including the ones rechtzeitig uses inside (`setup-node`, `upload-artifact`, `codeql-action/upload-sarif`), so a commit that exists only in a fork can't run. Dependabot updates the lockfile in its pull requests. Not available on GitHub Enterprise Server. See [GitHub's docs](https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies).
