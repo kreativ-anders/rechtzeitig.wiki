@@ -9,5 +9,6 @@
   - [Code quality](Checks-Quality)
 - [Inputs](Inputs)
 - [Report](Report)
+  - [Report format](Report-format)
 - [Suppressions](Suppressions)
 - [Data and safety](Data-and-safety)

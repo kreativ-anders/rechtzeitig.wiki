@@ -21,4 +21,4 @@ suppress:
 | `reason` | Required, at least 15 characters. Placeholders such as `n/a` or `todo` do not count. |
 | `expires` | Last day, `YYYY-MM-DD`, at most a year ahead. Required for `accepted-risk`. |
 
-A turned-off rule still runs. The report shows it as suppressed with the reason and what it found; it does not count for `fail-on`. On a public repository with `report-visibility: auto` the run page shows only the number of suppressed rules. An entry with a problem turns nothing off, and `QUAL-SUPPRESS-001` names it. To turn off a whole group, use [`modules`](Inputs). Please report a `false-positive`; nothing is sent automatically.
+A turned-off rule still runs. The report shows it as suppressed with the reason and what it found; it does not count for `fail-on`. On a public repository the run page shows only the number of suppressed rules. An entry with a problem turns nothing off, and `QUAL-SUPPRESS-001` names it. To turn off a whole group, use [`modules`](Inputs). Please report a `false-positive`; nothing is sent automatically.

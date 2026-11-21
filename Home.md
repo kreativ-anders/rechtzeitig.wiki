@@ -6,7 +6,7 @@ You add one workflow file and need no account, secret or server. rechtzeitig is 
 
 1. Add one workflow file to your repository: [Getting started](Getting-started).
 2. Set your start page as `url`. Without it only the repository is checked.
-3. It runs every Monday. Findings show in the run summary and the Security tab, and GitHub emails you when a check fails.
+3. It runs when you commit the file, then every Monday. Findings show in the run summary and the Security tab, and GitHub emails you when a check fails. Coding agents read the [report JSON](Report-format).
 
 ## Questions
 

@@ -8,12 +8,14 @@ The checkout gives the current commit without submodules and LFS files. For thos
 
 ## The report
 
-| `report-visibility` | Shows |
-|---|---|
-| `auto` | Everything for private and internal repositories. For public ones only the counts per status; the details go to the Security tab. |
-| `full` | Everything, also on a public repository, where anyone can read it. |
+The visibility of the repository decides what the run shows:
 
-The run summary shows the findings and the checks that did not run; findings in a repository file also show as annotations. The artifact `rechtzeitig-report` holds `rechtzeitig-report.md`, `rechtzeitig-report.json` (every result with rule id, severity, status, message, locations, skip reasons and coverage) and `rechtzeitig-sbom.cdx.json` (CycloneDX 1.6). Secret values are redacted. GitHub deletes the artifact after 7 days.
+| Repository | Run page | Artifact `rechtzeitig-report` |
+|---|---|---|
+| Private or internal | One line per finding in the summary, the full log, annotations at files | `rechtzeitig-report.json`, `rechtzeitig-sbom.cdx.json` (CycloneDX 1.6) |
+| Public | Counts per status only; the findings go to the Security tab | none |
+
+Every run, public ones included, also writes the report JSON to `$RUNNER_TEMP/upload/rechtzeitig-report.json` and names the path in the output `report`. Later steps of the same job can read it; rechtzeitig uploads nothing from there. Fields, fingerprints and an example: [Report format](Report-format). The report is English. Secret values are redacted. GitHub deletes the artifact after 7 days.
 
 ## Security tab
 
@@ -29,4 +31,4 @@ A check without a finding saw nothing to report; that is not a confirmation.
 
 ## Why no issues
 
-rechtzeitig opens no issues: on a public repository they would point everyone to a weakness of your site. To get one anyway, read `rechtzeitig-report.json` in a later step and run `gh issue create`.
+rechtzeitig opens no issues: on a public repository they would point everyone to a weakness of your site. To get one anyway, read the file of the output `report` in a later step and run `gh issue create`.
