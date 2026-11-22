@@ -1,12 +1,12 @@
-<!-- Generated from checks/**/rule.yml of rechtzeitig v0.9.0 by npm run docs. Edit those, not this page. -->
+<!-- Generated from checks/**/rule.yml of rechtzeitig v0.10.0 by npm run docs. Edit those, not this page. -->
 
-All 100 checks, one page per group. Each names its legal basis and primary sources; findings are risk hints, not legal advice.
+All 110 checks, one page per group. Each names its legal basis and primary sources; findings are risk hints, not legal advice.
 
 **Scope** says what a check reads: *Website* runs with a `url`, *Repository* when `actions/checkout` runs before rechtzeitig, *Repository + website* needs both. `modules` picks groups or scopes, see [Inputs](Inputs). To turn one rule off: [Suppressions](Suppressions).
 
 | Group | Checks | What |
 |---|---|---|
-| [Legal](Checks-Legal) | 22 | Imprint, privacy policy, licenses, and for shops and subscriptions the cancellation, withdrawal and order buttons, prices and T&Cs. |
+| [Legal](Checks-Legal) | 32 | Imprint, privacy policy, licenses, and for shops and subscriptions the cancellation, withdrawal and order buttons, prices and T&Cs. |
 | [Privacy and consent](Checks-Privacy) | 16 | Cookies, trackers and third parties before consent, the consent banner, and whether the privacy policy names what the site and the code use. |
 | [Security](Checks-Security) | 42 | Headers, TLS, exposed files, committed secrets, vulnerable or invented packages, risky workflows and AI agent settings. |
 | [Sustainability](Checks-Sustainability) | 7 | Caching, compression, image formats, lazy loading, pages that work without JavaScript, green hosting. |
