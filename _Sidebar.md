@@ -7,6 +7,7 @@
   - [Sustainability](Checks-Sustainability)
   - [Accessibility](Checks-Accessibility)
   - [Code quality](Checks-Quality)
+  - [Digital Fairness Act proposal](Checks-Dfa)
   - [Fairness (DFA preview)](Fairness)
 - [Inputs](Inputs)
 - [Report](Report)
