@@ -4,7 +4,7 @@ Copy [examples/workflows/rechtzeitig.yml](https://github.com/kreativ-anders/rech
 
 ## 2. Set your site
 
-Set `url` to your start page; left empty, only the repository is checked. Then check `sales`, `subscriptions` and `fail-on`, and decide on the opt-ins `vulnerabilities`, `green-hosting` and the secret `IPINFO_TOKEN`. The site language is read from the start page (`language: auto`). The comments in the file explain each line, [Inputs](Inputs) has every other input, and [Data and safety](Data-and-safety) says what each opt-in sends.
+Set `url` to your start page; left empty, only the repository is checked. Then check `sales`, `subscriptions` and `fail-on`, and decide on the opt-ins `vulnerabilities`, `green-hosting` and the secret `IPINFO_TOKEN`. The site language is read from the start page: German, else English; any other language stops the run. The comments in the file explain each line, [Inputs](Inputs) has every other input, and [Data and safety](Data-and-safety) says what each opt-in sends.
 
 ## 3. Staging, preview and internal sites
 
