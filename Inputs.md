@@ -1,4 +1,4 @@
-<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v0.11.0 by npm run docs. Edit those, not this page. -->
+<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v0.12.0 by npm run docs. Edit those, not this page. -->
 
 Every input is optional; left out or empty it uses its default. Outputs: `result` is `pass`, `warn` or `fail`; `report` is the path of the report JSON on the runner ([Report](Report)). First setup: [Getting started](Getting-started).
 
@@ -16,7 +16,7 @@ Every input is optional; left out or empty it uses its default. Outputs: `result
 | `green-hosting` | `false` | Opt-in. true asks api.thegreenwebfoundation.org whether the site's host runs on green energy and sends the host name only. false = send nothing, skip the rule. |
 | `require-sandbox` | `true` | true = stop when Chrome cannot start with its sandbox. false = then scan without it, only for sites you trust. |
 | `allow-private-url` | `false` | true = the host of url may be a private or local address (localhost, own network). false = such a url stops the scan, and the scan never connects to private or local addresses. |
-| `sarif-upload` | `auto` | Upload the findings as SARIF to GitHub code scanning, so they show as alerts in the Security tab, which only people with write access see. auto = upload where GitHub allows it (job permission security-events write; private repositories also need actions read and GitHub Code Security), otherwise skip with a notice. true = the same, but a skip or failure is a warning. false = never. The upload never fails the job. |
+| `sarif-upload` | `auto` | Upload the findings as SARIF to GitHub code scanning, so they show as alerts in the Security tab, which only people with write access see. auto = upload where GitHub allows it (job permission security-events write; private repositories also need actions read and GitHub Code Security), otherwise skip with a notice. false = never. The upload never fails the job. |
 
 ## What runs when
 
