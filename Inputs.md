@@ -1,4 +1,4 @@
-<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v0.13.0 by npm run docs. Edit those, not this page. -->
+<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v1.0.0 by npm run docs. Edit those, not this page. -->
 
 Every input is optional; left out or empty it uses its default. Outputs: `result` is `pass`, `warn` or `fail`; `report` is the path of the report JSON on the runner ([Report](Report)). First setup: [Getting started](Getting-started).
 
@@ -31,6 +31,7 @@ Most checks always run. These need a setting; without it they are skipped and th
 | [No strike-through price against the RRP](Checks-Dfa#leg-dfa-001) | only with `sales: true` |
 | [Renewal and trial terms are as visible as the price](Checks-Dfa#leg-dfa-008) | only with `subscriptions: true` |
 | [Free trials and renewals send a reminder](Checks-Dfa#leg-dfa-006) | only with `subscriptions: true` |
+| [Accessibility information is published and names the market surveillance authority](Checks-Legal#leg-de-bfsg-001) | only with `sales: true` |
 | [Cancellation button for subscriptions](Checks-Legal#leg-de-btn-001) | only with `subscriptions: true` |
 | [T&Cs: at most one month notice after an automatic renewal](Checks-Legal#leg-de-agb-002) | only with `subscriptions: true` |
 | [Order button "zahlungspflichtig bestellen"](Checks-Legal#leg-de-btn-003) | only with `sales: true` |
