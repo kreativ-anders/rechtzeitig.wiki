@@ -1,4 +1,4 @@
-<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v1.0.0 by npm run docs. Edit those, not this page. -->
+<!-- Generated from action.yml and checks/**/rule.yml of rechtzeitig v1.1.0 by npm run docs. Edit those, not this page. -->
 
 Every input is optional; left out or empty it uses its default. Outputs: `result` is `pass`, `warn` or `fail`; `report` is the path of the report JSON on the runner ([Report](Report)). First setup: [Getting started](Getting-started).
 
