@@ -12,7 +12,7 @@ The visibility of the repository decides what the run shows:
 
 | Repository | Run page | Artifact `rechtzeitig-report` |
 |---|---|---|
-| Private or internal | One line per finding in the summary, the full log, annotations at files | `rechtzeitig-report.json`, `rechtzeitig-sbom.cdx.json` (CycloneDX 1.6) |
+| Private or internal | One line per finding in the summary, the full log, annotations at files | `rechtzeitig-report.json` |
 | Public | Counts per status only; the findings go to the Security tab | none |
 
 Every run, public ones included, also writes the report JSON to `$RUNNER_TEMP/upload/rechtzeitig-report.json` and names the path in the output `report`. Later steps of the same job can read it; rechtzeitig uploads nothing from there. Fields, fingerprints and an example: [Report format](Report-format). The report is English. Secret values are redacted. GitHub deletes the artifact after 7 days.
