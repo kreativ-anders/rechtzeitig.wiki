@@ -1,4 +1,6 @@
-What rechtzeitig reads and what you get back. Inputs that change it: [Inputs](Inputs).
+What rechtzeitig reads from your website and repository, and what you get back: findings on the run page, a JSON report and alerts in GitHub's Security tab.
+
+Inputs that change it: [Inputs](Inputs).
 
 ## What is read
 

@@ -1,4 +1,4 @@
-When a rule does not fit your project, turn it off with a reason the report shows.
+When a rule does not fit your project, turn it off in `.github/rechtzeitig.yml` with a category and a reason; the report still shows the rule as suppressed.
 
 Copy [examples/rechtzeitig.yml](https://github.com/kreativ-anders/rechtzeitig/blob/main/examples/rechtzeitig.yml) to `.github/rechtzeitig.yml` in the checked-out repository:
 

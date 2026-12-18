@@ -1,4 +1,4 @@
-For a security review: what a run contacts and how to run it safely.
+For a security review: what data a rechtzeitig run sends to your website, GitHub and opt-in services, and how to run the action safely in your workflows.
 
 ## Data that leaves the runner
 
