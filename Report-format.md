@@ -19,8 +19,8 @@
 | `startedAt` | string | Start of the scan, ISO 8601 |
 | `target.url` | string | Final URL of the start page, when a site was scanned |
 | `target.repository` | string | Folder name of the scanned repository |
-| `target.languages` | string[] | Scan languages (word lists in `lang/`) |
-| `target.languages_from` | `input` `page` `default` | From the input `language`, from the start page (`auto`), or the fallback `de` |
+| `target.languages` | string[] | The scan language, one element (word list in `lang/`) |
+| `target.languages_from` | `page` | Always `page`: the start page's language picked the scan language |
 | `coverage` | object | What the repository scan could not see or read: submodules, LFS pointers, large and binary files, lockfiles, private package sources |
 | `results` | array | One entry per check: every check, also those without a finding and skipped ones |
 
@@ -66,7 +66,7 @@ Compare fingerprints between runs to see what is new, what is gone and what stay
   "schema_version": 2,
   "version": "0.9.0",
   "startedAt": "2026-11-23T05:17:02.114Z",
-  "target": { "url": "https://www.example.de/", "repository": "shop", "languages": ["de", "en"], "languages_from": "page" },
+  "target": { "url": "https://www.example.de/", "repository": "shop", "languages": ["de"], "languages_from": "page" },
   "results": [
     {
       "rule": "SEC-SECRETS-001",
